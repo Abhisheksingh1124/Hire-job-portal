@@ -1,0 +1,189 @@
+@import "tailwindcss";
+
+/* Global */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+body {
+  font-family: sans-serif;
+  overflow-x: hidden;
+  max-width: 100%;
+}
+
+/* Animated Gradient Background */
+.hero-bg {
+  background:
+    radial-gradient(circle at top left, #2563eb33, transparent 30%),
+    radial-gradient(circle at bottom right, #7c3aed33, transparent 30%);
+}
+
+/* Glass Effect */
+.glass-card {
+  background: rgba(15, 23, 42, 0.6);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255,255,255,0.08);
+  box-shadow:
+    0 8px 32px rgba(0,0,0,0.25);
+}
+
+/* Modern Buttons */
+.primary-btn {
+  background: linear-gradient(
+    135deg,
+    #2563eb,
+    #7c3aed
+  );
+
+  transition: all 0.3s ease;
+
+  box-shadow:
+    0 10px 25px rgba(37,99,235,0.35);
+}
+
+.primary-btn:hover {
+  transform: translateY(-3px) scale(1.02);
+
+  box-shadow:
+    0 15px 35px rgba(37,99,235,0.45);
+}
+
+.secondary-btn {
+  transition: all 0.3s ease;
+}
+
+.secondary-btn:hover {
+  transform: translateY(-2px);
+}
+
+/* Hero Animation */
+.hero-title {
+  animation: fadeUp 1s ease;
+}
+
+.hero-subtitle {
+  animation: fadeUp 1.2s ease;
+}
+
+.hero-buttons {
+  animation: fadeUp 1.4s ease;
+}
+
+/* Floating Animation */
+.float-animation {
+  animation: float 4s ease-in-out infinite;
+}
+
+/* Card Hover */
+.feature-card {
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-10px);
+
+  box-shadow:
+    0 20px 40px rgba(0,0,0,0.3);
+
+  border-color: rgba(59,130,246,0.5);
+}
+
+/* Glow Effect */
+.glow-blue {
+  box-shadow:
+    0 0 40px rgba(37,99,235,0.35);
+}
+
+.glow-purple {
+  box-shadow:
+    0 0 40px rgba(124,58,237,0.35);
+}
+
+.glow-cyan {
+  box-shadow:
+    0 0 40px rgba(6,182,212,0.35);
+}
+
+/* Navbar Blur */
+.nav-blur {
+  backdrop-filter: blur(18px);
+  background: rgba(2,6,23,0.75);
+}
+
+/* Dashboard Cards */
+.dashboard-card {
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-5px);
+
+  box-shadow:
+    0 15px 35px rgba(0,0,0,0.25);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0f172a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2563eb;
+  border-radius: 10px;
+}
+
+/* Animations */
+@keyframes fadeUp {
+
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+}
+
+@keyframes float {
+
+  0% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-15px);
+  }
+
+  100% {
+    transform: translateY(0px);
+  }
+
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+
+  .hero-title {
+    font-size: 3rem !important;
+  }
+
+}
